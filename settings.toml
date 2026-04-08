@@ -1,0 +1,8 @@
+[project]
+main_keyword      = "palfish teacher app"   # e.g. "lucidchart full version free download"
+app_name          = "Palfish Teacher"   # e.g. "LucidChart"
+short_description = "The Palfish Teacher app connects educators with students for interactive online English language lessons."   # e.g. "Professional diagramming tool for flowcharts and mind maps"
+meta_description  = "Explore the Palfish Teacher app with our comprehensive documentation site. Find a detailed download guide, features overview, and answers to frequently asked questions."   # 150-300 chars — shown in Google search results
+release_date      = "2026-04-08"   # e.g. "2026-04-07"
+
+additional_pages = ["palfish teacher app laptop", "palfish teacher app windows"]
